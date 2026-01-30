@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube Downloader</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>YouTube Downloader</h1>
+    <p class="subtitle">Download video dan audio dalam kualitas tinggi</p>
+
+    <input type="text" id="link" placeholder="Paste link YouTube di sini..." autocomplete="off">
+
+    <select id="format">
+      <option value="video">Video (MP4)</option>
+      <option value="audio">Audio (MP3)</option>
+    </select>
+
+    <button onclick="downloadVideo()">Download</button>
+
+    <div class="instructions">
+      <h3>Cara Penggunaan</h3>
+      <ol>
+        <li>Buka aplikasi YouTube dan salin link video.</li>
+        <li>Tempel link di kolom atas.</li>
+        <li>Pilih format, lalu klik Download.</li>
+      </ol>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
